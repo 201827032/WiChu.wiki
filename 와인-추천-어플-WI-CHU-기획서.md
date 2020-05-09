@@ -46,4 +46,5 @@
 
 ## 화면 개요
 
-(![SplashScreen_01](https://user-images.githubusercontent.com/65023087/81478118-268f7500-9256-11ea-9c2b-c61aadb0b830.jpg))
+![SplashScreen_01](https://user-images.githubusercontent.com/65023087/81478118-268f7500-9256-11ea-9c2b-c61aadb0b830.jpg)
+![MainScreen_01](https://user-images.githubusercontent.com/65023087/81478125-30b17380-9256-11ea-9f7d-e1ee35851736.jpg)
